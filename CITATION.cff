@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "global-groundwater-regime"
+message: "If you use this repository, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: "DİKBAŞ"
+    given-names: "Fatih"
+repository-code: "https://github.com/fdikbas/global-groundwater-regime"
+license: "GPL-3.0"
